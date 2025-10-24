@@ -5,6 +5,5 @@
 
 - avocado
 - lime
-- salt
 
 ## Instructions
